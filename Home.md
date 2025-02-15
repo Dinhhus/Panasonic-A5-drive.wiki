@@ -10,8 +10,13 @@ Close loop Control wiring connection example:
 Alarm Connection to RichAuto A13
 
 RichAuto input:
+
 ![image](https://github.com/user-attachments/assets/8a2f50b2-1882-4b88-bd71-cca12172c94f)
 
+**Cách set-up A5 cho RichAuto (trong manual của RichAuto)**
+
+![image](https://github.com/user-attachments/assets/fd431613-9398-4f1f-b5bf-725712cb4fed)
+![image](https://github.com/user-attachments/assets/58f2a9e1-f1cb-4140-999b-d8d8dd95127c)
 
 
 All fuction:

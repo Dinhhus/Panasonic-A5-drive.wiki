@@ -1,6 +1,6 @@
 Welcome to the Panasonic-A5-drive wiki!
 
-Break conection for X4 connector:
+Break conection for X4 connector, khi nối nhớ cho servo-On về low thì break sẽ nhả sau khi servo-on:
 ![image](https://github.com/user-attachments/assets/222fbf68-cd16-4ecb-83aa-7fb002ae27f4)
 
 Close loop Control wiring connection example:

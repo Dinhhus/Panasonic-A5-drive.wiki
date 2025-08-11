@@ -1,5 +1,9 @@
 Welcome to the Panasonic-A5-drive wiki!
 
+## Nếu muốn servo Panasonic A5 luôn On thì ta SET Pr4.05 thành 8618883
+<img width="821" height="72" alt="image" src="https://github.com/user-attachments/assets/ba19339f-a5bf-4e8c-8b8c-d4a90c996261" />
+
+
 Break conection for X4 connector, khi nối nhớ cho servo-On về low thì break sẽ nhả sau khi servo-on:
 ![image](https://github.com/user-attachments/assets/222fbf68-cd16-4ecb-83aa-7fb002ae27f4)
 
